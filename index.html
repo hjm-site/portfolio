@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>현정민 | 웹 퍼블리셔 포트폴리오</title>
   <meta name="description" content="공공기관 홈페이지부터 영어 교육 서비스까지, PC·태블릿·모바일 화면을 만드는 웹 퍼블리셔 현정민의 포트폴리오입니다.">
-  <meta name="theme-color" content="#ff8fb8">
+  <meta name="theme-color" content="#1e1219">
   <meta property="og:type" content="website">
   <meta property="og:title" content="현정민 | 웹 퍼블리셔 포트폴리오">
   <meta property="og:description" content="웹 퍼블리싱 4년 이상 · 참여 프로젝트 50개 이상 · 퍼블리싱 화면 1,000개 이상">
@@ -13,29 +13,26 @@
   <meta property="og:url" content="https://hjm-site.github.io/portfolio/">
   <link rel="icon" href="img/favicon.ico">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="preconnect" href="https://d26ciffk7xlrlz.cloudfront.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
-
+  <div class="progress" aria-hidden="true"><span></span></div>
 
   <header class="hd">
     <div class="wrap hd__in">
-      <a class="logo" href="#top" aria-label="현정민 포트폴리오 처음으로">
-        HJM<span class="logo__dot">.</span>
-      </a>
+      <a class="logo" href="./" aria-label="현정민 포트폴리오 처음으로">HJM<span class="logo__dot">.</span><small class="logo__sub">Web Publisher</small></a>
       <button class="hd__toggle" type="button" aria-expanded="false" aria-controls="gnb">
         <span class="sr">메뉴 열기</span><i aria-hidden="true"></i>
       </button>
       <nav id="gnb" class="gnb" aria-label="주 메뉴">
         <ul>
-          <li><a href="#top">소개</a></li>
-          <li><a href="#career">경력</a></li>
-          <li><a href="#works">작업</a></li>
-          <li><a href="#skills">기술</a></li>
+          <li><a href="#top"><span class="gnb__no">00</span>소개</a></li>
+          <li><a href="#career"><span class="gnb__no">01</span>경력</a></li>
+          <li><a href="#works"><span class="gnb__no">02</span>작업</a></li>
+          <li><a href="#skills"><span class="gnb__no">03</span>기술</a></li>
         </ul>
       </nav>
     </div>
@@ -44,62 +41,75 @@
   <main id="main">
     <!-- 소개 -->
     <section id="top" class="hero">
+      <div class="hero__grid" aria-hidden="true"></div>
       <div class="wrap hero__in">
         <div class="hero__text">
-          <p class="hero__hello">Web Publisher · Portfolio</p>
+          <p class="eyebrow">Web Publisher — Hyun Jeongmin</p>
           <h1 class="hero__title">
-            디자인을 그대로,<br>
-            누구나 쓰기 쉽게<br>
-            만드는 퍼블리셔<br>
-            <em>현정민</em>이에요
+            <span class="line">디자인을 그대로,</span>
+            <span class="line">누구나 쓰기 쉽게</span>
+            <span class="line">만드는 퍼블리셔</span>
+            <span class="line"><em>현정민</em>이에요<span class="caret" aria-hidden="true"></span></span>
           </h1>
           <p class="hero__lead">
-            공공기관 홈페이지와 영어 교육 서비스를 중심으로<br class="pc">
-            PC · 태블릿 · 모바일 화면을 만들어 왔어요.<br>
+            공공기관 홈페이지와 영어 교육 서비스를 중심으로
+            PC · 태블릿 · 모바일 화면을 만들어 왔어요.
             지금도, 앞으로도 끊임없이 업데이트되며 성장하는 중이에요.
           </p>
-          <a class="hero__cta" href="#works">작업 보러 가기 <span aria-hidden="true">↓</span></a>
+          <div class="hero__cta">
+            <a class="btn btn--pink" href="#works">작업 보기</a>
+            <a class="btn btn--ghost" href="#career">경력 보기</a>
+          </div>
+          <ul class="stats" aria-label="경력 요약">
+            <li><strong><span data-count="4">4</span><i>년+</i></strong><em>웹 퍼블리싱 경력</em></li>
+            <li><strong><span data-count="50">50</span><i>개+</i></strong><em>참여 프로젝트</em></li>
+            <li><strong><span data-count="1000">1,000</span><i>개+</i></strong><em>퍼블리싱한 화면</em></li>
+          </ul>
         </div>
-        <ul class="stats" aria-label="경력 요약">
-          <li class="stat"><strong><span data-count="4">4</span>년+</strong><em>웹 퍼블리싱 경력</em></li>
-          <li class="stat"><strong><span data-count="50">50</span>개+</strong><em>참여 프로젝트</em></li>
-          <li class="stat"><strong><span data-count="1000">1,000</span>개+</strong><em>퍼블리싱한 화면</em></li>
-        </ul>
+        <div class="wall" aria-hidden="true">
+          <div class="wall__tilt" data-wall></div>
+        </div>
       </div>
     </section>
 
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" data-marquee></div></div>
+
     <!-- 경력 -->
     <section id="career" class="sec">
-      <div class="wrap">
-        <h2 class="sec__title"><span class="sec__no" aria-hidden="true">01</span>경력</h2>
+      <div class="wrap sec__split">
+        <header class="sec__head">
+          <p class="sec__no">01</p>
+          <h2 class="sec__title">경력</h2>
+          <p class="sec__desc">네 곳의 회사에서 4년 넘게 화면을 만들었어요.</p>
+        </header>
         <ol class="timeline">
           <li class="tl">
-            <p class="tl__date">2025.12 – 현재</p>
-            <div class="tl__card">
+            <p class="tl__date"><b>2025.12</b> – 현재</p>
+            <div class="tl__body">
               <h3>(주)펜타코드 <small>디자인팀 · 웹 퍼블리셔</small></h3>
               <p>공공기관·지자체·문화재단 홈페이지 신규 구축과 유지보수를 해요. Figma 시안을 받아 반응형으로 퍼블리싱해 개발팀에 전달하고, 웹 접근성 심사 결과를 반영해요.</p>
               <ul class="tags"><li>신규 구축</li><li>유지보수</li><li>웹 접근성</li><li>약 740화면</li></ul>
             </div>
           </li>
           <li class="tl">
-            <p class="tl__date">2023.02 – 2025.08</p>
-            <div class="tl__card">
+            <p class="tl__date"><b>2023.02</b> – 2025.08</p>
+            <div class="tl__body">
               <h3>(주)엘포트 <small>마케팅팀 · 반응형 웹 퍼블리셔</small></h3>
               <p>영어 교육 서비스의 학습 화면, 홈페이지, 관리자 페이지를 만들고 유지보수했어요. 2025.03 퇴사 후 2025.08까지 프리랜서로 작업을 이어 갔어요.</p>
               <ul class="tags"><li>프로젝트 30개</li><li>학습 애니메이션</li><li>약 450화면</li></ul>
             </div>
           </li>
           <li class="tl">
-            <p class="tl__date">2022.12 – 2023.02</p>
-            <div class="tl__card">
+            <p class="tl__date"><b>2022.12</b> – 2023.02</p>
+            <div class="tl__body">
               <h3>(주)비콘 <small>개발팀</small></h3>
               <p>기업과 인플루언서를 연결하는 콘테스트 플랫폼을 새로 만들었어요. 퍼블리싱과 함께 Spring 화면 연동까지 맡았어요.</p>
               <ul class="tags"><li>신규 구축</li><li>Java · Oracle</li></ul>
             </div>
           </li>
           <li class="tl">
-            <p class="tl__date">2021.10 – 2022.10</p>
-            <div class="tl__card">
+            <p class="tl__date"><b>2021.10</b> – 2022.10</p>
+            <div class="tl__body">
               <h3>(주)이에스리조트클럽 <small>정보기술팀</small></h3>
               <p>회사 홈페이지를 리뉴얼하고, 회의 자료를 올리는 PHP 주간업무보고 게시판을 직접 만들었어요.</p>
               <ul class="tags"><li>홈페이지 리뉴얼</li><li>PHP · MS-SQL</li></ul>
@@ -110,469 +120,30 @@
     </section>
 
     <!-- 작업 -->
-    <section id="works" class="sec sec--pink">
+    <section id="works" class="sec sec--works">
       <div class="wrap">
-        <h2 class="sec__title"><span class="sec__no" aria-hidden="true">02</span>작업</h2>
-        <p class="sec__desc">최신 회사 순으로 정리했어요. 화면은 자동으로 천천히 스크롤돼요. 마우스를 올리면 잠깐 멈춰요.</p>
-
-        <div class="tabs" role="tablist" aria-label="회사별 작업">
-          <button type="button" role="tab" id="tab-penta" aria-controls="panel-penta" aria-selected="true">펜타코드</button>
-          <button type="button" role="tab" id="tab-lport" aria-controls="panel-lport" aria-selected="false" tabindex="-1">엘포트</button>
-          <button type="button" role="tab" id="tab-vicon" aria-controls="panel-vicon" aria-selected="false" tabindex="-1">비콘</button>
-          <button type="button" role="tab" id="tab-esresort" aria-controls="panel-esresort" aria-selected="false" tabindex="-1">이에스리조트클럽</button>
-        </div>
-
-        <!-- ===== 펜타코드 ===== -->
-        <div class="panel" role="tabpanel" id="panel-penta" aria-labelledby="tab-penta" tabindex="0">
-          <div class="co">
-            <p class="co__period">2025.12 – 현재 · 디자인팀 웹 퍼블리셔</p>
-            <h3 class="co__name">(주)펜타코드</h3>
-            <p class="co__desc">공공기관 홈페이지를 주로 만들어요. 디자인은 디자인팀, 기능은 개발팀이 맡고 저는 화면 퍼블리싱 전체를 담당해요.</p>
+        <header class="sec__head sec__head--row">
+          <div>
+            <p class="sec__no">02</p>
+            <h2 class="sec__title">작업</h2>
           </div>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">01</p>
-              <h4 class="feat__title">겨레말큰사전 남북공동편찬사업회</h4>
-              <p class="feat__meta">2026.01 – 2026.11 · 신규 구축 · 71화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/gyeoremal/pc.jpg" alt="겨레말큰사전 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/gyeoremal/tab.jpg" alt="겨레말큰사전 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/gyeoremal/mo.jpg" alt="겨레말큰사전 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>메인 비주얼 슬라이드에 일시정지·이전·다음 버튼과 현재 위치를 넣어 접근성 확보</li>
-                <li>편찬요강처럼 긴 문서형 콘텐츠를 읽기 쉬운 본문 스타일로 정리</li>
-                <li>통합검색, 전체메뉴, 게시판(겨레말 톺아보기 등) 제작</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>SCSS</li><li>JavaScript</li><li>Swiper</li></ul>
-              <div class="feat__links">
-                <a class="btn" href="https://www.gyeoremal.or.kr/user/index.php" target="_blank" rel="noopener">사이트 보기<span class="sr">: 겨레말큰사전 (새 창)</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">02</p>
-              <h4 class="feat__title">인천영종구육아종합지원센터</h4>
-              <p class="feat__meta">2026.09 – 2026.11 · 신규 구축 · 119화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/yjgscc/pc.jpg" alt="인천영종구육아종합지원센터 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/yjgscc/tab.jpg" alt="인천영종구육아종합지원센터 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/yjgscc/mo.jpg" alt="인천영종구육아종합지원센터 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>보육교직원 교육 신청을 캘린더형과 목록형 두 가지 보기로 제작</li>
-                <li>교육·프로그램 목록 → 상세 → 신청 흐름을 공통 컴포넌트로 묶어 화면이 많아도 일관되게 구현</li>
-                <li>메인 교육 일정 캘린더와 대상별(양육자·보육교직원) 구분 표시</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>SCSS</li><li>JavaScript</li><li>jQuery</li><li>gulp</li></ul>
-              <div class="feat__links">
-                <a class="btn" href="https://www.yjgscc.or.kr/main/main.do" target="_blank" rel="noopener">사이트 보기<span class="sr">: 인천영종구육아종합지원센터 (새 창)</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">03</p>
-              <h4 class="feat__title">인천 영종구 통합 홈페이지</h4>
-              <p class="feat__meta">2026.01 – 2026.12 · 신규 구축 · 하위 사이트 5개 · 199화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/yeongjong/pc.jpg" alt="영종구의회 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/yeongjong/tab.jpg" alt="영종구의회 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/yeongjong/mo.jpg" alt="영종구의회 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>복지포털 89 · 구의회 85 · 영문 15 · 구청 대표 9 · 문화지도 1화면을 같은 공통 레이아웃 위에서 사이트별 테마로 구현</li>
-                <li>의사일정, 현역의원 슬라이드, 새소식 탭 등 공공기관 메인 구성 요소 제작</li>
-                <li>공공기관 웹 접근성 기준(대체 텍스트, 키보드 이동, 제목 구조)에 맞춰 마크업</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>SCSS</li><li>JavaScript</li><li>jQuery</li><li>반응형</li></ul>
-              <div class="feat__links">
-                <a class="btn" href="https://www.yeongjong.go.kr/council/main.do" target="_blank" rel="noopener">구의회 보기<span class="sr">(새 창)</span></a>
-                <a class="btn btn--line" href="https://www.yeongjong.go.kr/welfare/main.do" target="_blank" rel="noopener">복지포털 보기<span class="sr">(새 창)</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">04</p>
-              <h4 class="feat__title">인천대학교 평생교육원</h4>
-              <p class="feat__meta">2026.01 – 2026.12 · 신규 구축 · 102화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/icpg/pc.jpg" alt="인천대학교 평생교육원 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/icpg/tab.jpg" alt="인천대학교 평생교육원 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/icpg/mo.jpg" alt="인천대학교 평생교육원 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>좌측 고정 메뉴와 크기가 다른 카드가 섞인 메인 그리드를 반응형으로 구현</li>
-                <li>K-컬처센터·기획과정·협약과정 등 과정별 개설과목 목록 → 상세 → 신청 → 완료 흐름 제작</li>
-                <li>오픈 후 메뉴 추가·위치 변경 요청을 2·3차에 걸쳐 반영</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>SCSS</li><li>JavaScript</li><li>jQuery</li><li>반응형</li></ul>
-              <div class="feat__links">
-                <a class="btn" href="https://icpg.inu.ac.kr/main/main.do" target="_blank" rel="noopener">사이트 보기<span class="sr">: 인천대학교 평생교육원 (새 창)</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">05</p>
-              <h4 class="feat__title">인천산업단지복합문화센터 산다락</h4>
-              <p class="feat__meta">2026.10 – 2026.12 · 신규 구축 · 52화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/sandarak/pc.jpg" alt="산다락 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/sandarak/tab.jpg" alt="산다락 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/sandarak/mo.jpg" alt="산다락 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>프로그램 수강신청 → 결제(일반·산단 근로자) → 대기 결제 → 완료 흐름 제작</li>
-                <li>공간 대관 안내·신청·예약 완료, 마이페이지 수강·대관 현황 화면 구현</li>
-                <li>메인 섹션의 마우스 오버 효과 등 인터랙션 적용</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>SCSS</li><li>JavaScript</li><li>jQuery</li><li>반응형</li></ul>
-              <div class="feat__links">
-                <a class="btn" href="https://www.sandarak.kr/main/main.do" target="_blank" rel="noopener">사이트 보기<span class="sr">: 산다락 (새 창)</span></a>
-              </div>
-            </div>
-          </article>
-
-          <div class="more">
-            <h4 class="more__title">그 밖의 작업</h4>
-            <ul class="minis">
-              <li class="mini">
-                <div class="mini__screen"><img src="img/more/jeongseon.jpg" alt="정선군평생학습관 학습관 시설 소개 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">정선군평생학습관</h5>
-                  <p class="mini__meta">2026.08 – 12 · 신규 57화면</p>
-                  <p class="mini__desc">시설 대관 예약, 교육·강사·동아리 신청과 마이페이지까지 학습관 서비스 전체를 퍼블리싱했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/suwon.jpg" alt="수원문화재단 수원화성관광 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">수원문화재단</h5>
-                  <p class="mini__meta">2026.07 – 12 · 신규 45화면</p>
-                  <p class="mini__desc">재단, 수원화성관광, 운영시설, 영문, 미디어센터까지 사이트 5개를 각 테마에 맞춰 작업했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/crm.jpg" alt="에실로 스텔리스트 CRM 고객 상세 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">에실로 스텔리스트 CRM</h5>
-                  <p class="mini__meta">2026.04 – 12 · 신규 39화면</p>
-                  <p class="mini__desc">안경원·영업사원·고객 권한별로 고객·구매·방문·보증 관리 화면과 등록 팝업을 만들었어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/gwanak.jpg" alt="관악중소벤처진흥원 통합플랫폼 관악S밸리 MAP PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">관악중소벤처진흥원 통합플랫폼</h5>
-                  <p class="mini__meta">2025.12 – 2026.12 · 신규·고도화 30화면</p>
-                  <p class="mini__desc">지도 기반 관악S밸리 소개, 공고 신청, 공간 대관 단계 화면, 기업회원 성과관리를 구현했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/highway.jpg" alt="고속도로 통행료 웹 · 앱 서비스 신청 안내 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">고속도로 통행료 웹 · 앱</h5>
-                  <p class="mini__meta">2026.10 – 12 · 웹 18화면 · 앱 9화면</p>
-                  <p class="mini__desc">하이패스 감면 서비스 신청 흐름(안내 → 약관 → 신청 → 조회)과 앱 계정·차량 관리 화면을 작업했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/bio.jpg" alt="바이오피던스 회사 소개 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">바이오피던스</h5>
-                  <p class="mini__meta">2025.12 – 2026.01 · 사용자·관리자</p>
-                  <p class="mini__desc">회사 소개, 고객지원, 마이페이지 대시보드·헬프데스크와 안내 메일 템플릿을 만들었어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/carbon.jpg" alt="유지보수 인천탄소중립포털 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">유지보수</h5>
-                  <p class="mini__meta">공공기관 운영 사이트</p>
-                  <p class="mini__desc">IFEZ 웹 접근성 인증 심사 결과 반영, 인천탄소중립포털, 솔라시도기업도시, 인천소상공인지원통합포털, 미추홀문화회관, 에실로 EXPERT·맵, 챗봇</p>
-                </div>
-              </li>            </ul>
-          </div>
-        </div>
-
-        <!-- ===== 엘포트 ===== -->
-        <div class="panel" role="tabpanel" id="panel-lport" aria-labelledby="tab-lport" tabindex="0" hidden>
-          <div class="co">
-            <p class="co__period">2023.02 – 2025.08 · 마케팅팀 반응형 웹 퍼블리셔</p>
-            <h3 class="co__name">(주)엘포트</h3>
-            <p class="co__desc">영어 교육 서비스 회사예요. 기획 1–2명, 개발 1–2명과 함께 퍼블리싱을 혼자 맡아 학습 화면부터 홈페이지까지 만들었어요.</p>
-          </div>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">01</p>
-              <h4 class="feat__title">로보영어 학습</h4>
-              <p class="feat__meta">2023.02 – 2024.06 · 신규 · 71화면 · PC · 태블릿</p>
-            </div>
-            <div class="devices devices--two" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/robostudy/pc.jpg" alt="로보영어 학습 게임 화면 모음 PC" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab dv--land"><div class="dv__screen"><img src="img/dev/robostudy/tab.jpg" alt="로보영어 학습 게임 화면 모음 태블릿" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>유아·초등 대상 게임형 영어 학습 화면 전체를 퍼블리싱</li>
-                <li>크러시·매칭·퍼즐·OX 게임의 시작 → 진행 → 결과 상태를 각각 구현</li>
-                <li>캐릭터·보상 연출에 애니메이션을 넣어 학습 몰입도를 높임</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>CSS 애니메이션</li><li>JavaScript</li><li>jQuery</li></ul>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">02</p>
-              <h4 class="feat__title">로보영어 홈페이지</h4>
-              <p class="feat__meta">2023.11 – 2024.10 · 신규 · 25화면 · 메인 17차 수정</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/robohome/pc.jpg" alt="로보영어 홈페이지 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/robohome/tab.jpg" alt="로보영어 홈페이지 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/robohome/mo.jpg" alt="로보영어 홈페이지 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>학습 기기 기반 영어 서비스의 소개 홈페이지 제작</li>
-                <li>학습 모드·라이팅 모드·커리큘럼 교재 소개 화면을 반응형으로 구현</li>
-                <li>교재 선택 → 결제 → 완료까지 구매 흐름 제작, 메인은 17차까지 수정 반영</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li><li>Swiper</li></ul>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">03</p>
-              <h4 class="feat__title">퍼스트위클리</h4>
-              <p class="feat__meta">2024.11 – 2025.08 · 신규 · 43화면 · 메인 7차 수정</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/firstweekly/pc.jpg" alt="퍼스트위클리 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/firstweekly/tab.jpg" alt="퍼스트위클리 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/firstweekly/mo.jpg" alt="퍼스트위클리 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>주간 영자신문 구독·학습 서비스의 메인, 랜딩, 스페셜 에디션 페이지 제작</li>
-                <li>독자 수준별(Kinder·Kids·Junior·Teen·General) 신문 보기 화면을 같은 틀에서 테마만 바꿔 구현</li>
-                <li>AI 회화, 이북, 구독 안내와 결제 흐름까지 반응형으로 제작</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li><li>Swiper</li></ul>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">04</p>
-              <h4 class="feat__title">퍼스트타임즈줌</h4>
-              <p class="feat__meta">2024.12 – 2025.07 · 신규 · 18화면 · 메인 6차 수정</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/firsttimeszoom/pc.jpg" alt="퍼스트타임즈줌 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/firsttimeszoom/tab.jpg" alt="퍼스트타임즈줌 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/firsttimeszoom/mo.jpg" alt="퍼스트타임즈줌 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>영자신문 기반 화상 수업 서비스의 메인과 수업 소개 화면 제작</li>
-                <li>연령별 예시 신문, 무료 수업 신청, 수강료 안내, 수업 교재 화면 구현</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li></ul>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">05</p>
-              <h4 class="feat__title">코코아</h4>
-              <p class="feat__meta">신규 구축 · 사용자 43화면 + 관리자 36화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/cocoa/pc.jpg" alt="코코아 메인 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/cocoa/tab.jpg" alt="코코아 메인 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/cocoa/mo.jpg" alt="코코아 메인 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>화상 영어 튜터 서비스의 메인, 튜터 프로필·예약, 수강 신청·결제, 나의 공부방 화면 제작</li>
-                <li>섹션별 스크롤 애니메이션과 마우스 오버 효과를 반응형으로 구현</li>
-                <li>튜터 관리, 수업 후기, 메시지 등 관리자 화면 36개 함께 작업</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li><li>반응형</li></ul>
-              <div class="feat__links"><a class="btn" href="https://cocoaeng.co.kr/cocoa/sub/index.html" target="_blank" rel="noopener">사이트 보기<span class="sr"> (새 창)</span></a></div>
-            </div>
-          </article>
-
-          <div class="more">
-            <h4 class="more__title">그 밖의 작업</h4>
-            <ul class="minis">
-              <li class="mini">
-                <div class="mini__screen"><img src="img/more/academyzoom.jpg" alt="학원줌 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">학원줌</h5>
-                  <p class="mini__meta">2025.02 – 07 · 신규 33화면</p>
-                  <p class="mini__desc">원장·학생 권한별 학원 관리와 수강·결제 화면, 서비스 소개 메인을 반응형으로 만들었어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/eurotutor.jpg" alt="유로튜터 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">유로튜터</h5>
-                  <p class="mini__meta">2023.09 – 2025.05 · 신규 30화면</p>
-                  <p class="mini__desc">화상 영어 수업방, 강사 프로필·예약, 수강 신청과 FAQ·이벤트 등 운영 화면을 작업했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/helloai.jpg" alt="Hello AI 시리즈 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">Hello AI 시리즈</h5>
-                  <p class="mini__meta">2024.08 – 2025.02 · 5종 25화면</p>
-                  <p class="mini__desc">홈페이지, 영어 작문 능력 시험, e북, 롸이팅 평가표, 스피킹까지 AI 학습 서비스 5종을 만들었어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/roboai.jpg" alt="로보영어 AI · 코코아 AI 스피킹 학습 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">로보영어 AI · 코코아 AI</h5>
-                  <p class="mini__meta">2024.05 – 06 · 신규 19화면</p>
-                  <p class="mini__desc">AI 스피킹·라이팅 학습 화면을 레벨·주제 선택부터 결과까지 학습 흐름에 맞춰 구현했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/roboacademy.jpg" alt="로보영어 부가 서비스 아카데미 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">로보영어 부가 서비스</h5>
-                  <p class="mini__meta">아카데미 · 레벨테스트 · 평가 외 30화면</p>
-                  <p class="mini__desc">아카데미 소개, 레벨테스트 평가지, 평가, 프리영작, 교재, 로보북 화면을 작업했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/kanga.jpg" alt="캉가잉글리쉬 로보 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">캉가잉글리쉬 로보</h5>
-                  <p class="mini__meta">2024.02 – 03 · 신규 12화면</p>
-                  <p class="mini__desc">브랜드 소개와 가맹 안내를 담은 학원 브랜드 사이트를 만들었어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/timesreading.jpg" alt="타임즈리딩 · 엘포트 홈페이지 타임즈리딩 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">타임즈리딩 · 엘포트 홈페이지</h5>
-                  <p class="mini__meta">신규 7화면 · 리뉴얼 7화면</p>
-                  <p class="mini__desc">영어 리딩 프로그램 타임즈리딩 사이트를 새로 만들고, 엘포트 회사 홈페이지를 리뉴얼했어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/lportadmin.jpg" alt="엘포트 관리자 이벤트 관리 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">엘포트 관리자</h5>
-                  <p class="mini__meta">신규 26화면</p>
-                  <p class="mini__desc">이벤트·회원·콘텐츠를 관리하는 관리자 목록·등록 화면을 만들었어요.</p>
-                </div>
-              </li>              <li class="mini">
-                <div class="mini__screen"><img src="img/more/bykids.jpg" alt="유지보수 바이키즈 메인 PC 화면" loading="lazy"></div>
-                <div class="mini__body">
-                  <h5 class="mini__title">유지보수</h5>
-                  <p class="mini__meta">운영 서비스</p>
-                  <p class="mini__desc">바이키즈, 스픽업, 캉가잉글리쉬, 와이드타임즈, 리필 운영과 팝업·공지·이벤트 이미지 제작</p>
-                </div>
-              </li>            </ul>
-          </div>
-        </div>
-
-        <!-- ===== 비콘 ===== -->
-        <div class="panel" role="tabpanel" id="panel-vicon" aria-labelledby="tab-vicon" tabindex="0" hidden>
-          <div class="co">
-            <p class="co__period">2022.12 – 2023.02 · 개발팀</p>
-            <h3 class="co__name">(주)비콘</h3>
-            <p class="co__desc">디자이너 1명, 개발자 2명과 함께 콘테스트 플랫폼을 새로 만들었어요.</p>
-          </div>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">01</p>
-              <h4 class="feat__title">비콘 홈페이지</h4>
-              <p class="feat__meta">2022.12 – 2023.01 · 신규 구축 · 17화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/vicon/pc.jpg" alt="비콘 메인과 콘테스트 목록·상세 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/vicon/tab.jpg" alt="비콘 메인과 콘테스트 목록 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/vicon/mo.jpg" alt="비콘 메인과 콘테스트 목록 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>기업과 인플루언서를 연결하는 콘테스트 플랫폼 신규 구축</li>
-                <li>기업·인플루언서 권한별로 다른 콘테스트 목록·상세·지원·후기 화면 제작</li>
-                <li>퍼블리싱한 화면을 Spring 템플릿에 직접 연동</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Spring</li><li>GitHub</li></ul>
-            </div>
-          </article>
-        </div>
-
-        <!-- ===== 이에스리조트클럽 ===== -->
-        <div class="panel" role="tabpanel" id="panel-esresort" aria-labelledby="tab-esresort" tabindex="0" hidden>
-          <div class="co">
-            <p class="co__period">2021.10 – 2022.10 · 정보기술팀</p>
-            <h3 class="co__name">(주)이에스리조트클럽</h3>
-            <p class="co__desc">처음 웹 퍼블리싱을 시작한 회사예요. 홈페이지 작업과 함께 사내 게시판 개발, 전산 관리를 맡았어요.</p>
-          </div>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">01</p>
-              <h4 class="feat__title">이에스리조트클럽 홈페이지</h4>
-              <p class="feat__meta">2022.03 · 리뉴얼 · 9화면</p>
-            </div>
-            <div class="devices" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/esresort/pc.jpg" alt="클럽이에스 소개·연혁 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-              <figure class="dv dv--tab"><div class="dv__screen"><img src="img/dev/esresort/tab.jpg" alt="클럽이에스 소개·연혁 태블릿 화면" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
-              <figure class="dv dv--mo"><div class="dv__screen"><img src="img/dev/esresort/mo.jpg" alt="클럽이에스 소개 모바일 화면" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>회사 소개·연혁·About, 이용약관, 개인정보처리방침, 오시는 길, 사이트맵 등 하위 페이지 리뉴얼</li>
-                <li>PC·태블릿·모바일 반응형으로 다시 제작</li>
-              </ul>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>반응형</li></ul>
-            </div>
-          </article>
-
-          <article class="feat">
-            <div class="feat__head">
-              <p class="feat__no">02</p>
-              <h4 class="feat__title">주간업무보고 게시판</h4>
-              <p class="feat__meta">2021.12 – 2022.01 · 신규 개발 · PC</p>
-            </div>
-            <div class="devices devices--one" data-devices>
-              <figure class="dv dv--pc"><div class="dv__screen"><img src="img/dev/weekly/pc.jpg" alt="주간업무보고 목록과 작성 PC 화면" loading="lazy"></div><figcaption>PC</figcaption></figure>
-            </div>
-            <div class="feat__body">
-              <ul class="points">
-                <li>회의 자료를 올리고 보는 사내 게시판을 PHP로 직접 개발</li>
-                <li>엑셀 내용을 붙여 넣어 표로 작성하는 기능 구현</li>
-                <li>종이로 나누던 회의 자료를 게시판으로 옮겨 종이 사용을 줄임</li>
-              </ul>
-              <ul class="tags"><li>PHP</li><li>MS-SQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            </div>
-          </article>
+          <p class="sec__desc">최신 회사 순으로 정리했어요. 대표작은 기기 화면이 천천히 스크롤되고, 마우스를 올린 화면만 멈춰요. <b>자세히 보기</b>를 누르면 그 프로젝트의 모든 화면을 볼 수 있어요.</p>
+        </header>
+        <div class="tabs" role="tablist" aria-label="회사별 작업" data-tabs></div>
+        <div data-panels>
+          <noscript><p>작업 목록은 JavaScript를 켜야 볼 수 있어요.</p></noscript>
         </div>
       </div>
     </section>
 
     <!-- 기술 -->
     <section id="skills" class="sec">
-      <div class="wrap">
-        <h2 class="sec__title"><span class="sec__no" aria-hidden="true">03</span>기술</h2>
+      <div class="wrap sec__split">
+        <header class="sec__head">
+          <p class="sec__no">03</p>
+          <h2 class="sec__title">기술</h2>
+          <p class="sec__desc">화면을 정확하게, 그리고 누구나 쓸 수 있게 만드는 데 필요한 것들이에요.</p>
+        </header>
         <ul class="skills">
           <li class="skill"><span class="skill__no" aria-hidden="true">01</span><h3>마크업 · 스타일</h3><p>HTML5 시맨틱 마크업, CSS3, SCSS, Flex·Grid 반응형 레이아웃, 크로스브라우징</p></li>
           <li class="skill"><span class="skill__no" aria-hidden="true">02</span><h3>스크립트 · 인터랙션</h3><p>JavaScript, jQuery, Swiper, GSAP, CSS 애니메이션</p></li>
@@ -585,10 +156,12 @@
   </main>
 
   <footer class="ft">
-    <div class="wrap">
-      <p class="ft__love">Thank you for watching.</p>
-      <p>© 2026 현정민 · 이 사이트는 HTML, CSS, JavaScript로 직접 만들었어요.</p>
-      <p class="ft__note">작업 화면의 디자인 저작권은 각 기관과 소속 회사에 있으며, 퍼블리싱 범위를 보여 드리기 위해 사용했어요.</p>
+    <div class="wrap ft__in">
+      <p class="ft__big">Thank you<br>for watching<span>.</span></p>
+      <div class="ft__info">
+        <p>© 2026 현정민 · 이 사이트는 HTML, CSS, JavaScript로 직접 만들었어요.</p>
+        <p class="ft__note">작업 화면의 디자인 저작권은 각 기관과 소속 회사에 있으며, 퍼블리싱 범위를 보여 드리기 위해 사용했어요.</p>
+      </div>
     </div>
   </footer>
 
