@@ -166,6 +166,16 @@
         // 지연 로딩 이미지는 탭이 열려 화면 가까이 오면 불러와요
       }
     });
+    // 그 밖의 작업 카드: 마우스를 올리면 내려갈 거리와 시간
+    Array.prototype.forEach.call(scope.querySelectorAll('.mini__screen img'), function (img) {
+      function m() {
+        var d = img.offsetHeight - img.parentNode.clientHeight;
+        if (!img.parentNode.clientHeight || d <= 4) { img.style.removeProperty('--dist'); return; }
+        img.style.setProperty('--dist', -d + 'px');
+        img.style.setProperty('--dur', Math.max(2, Math.min(10, d / 120)).toFixed(1) + 's');
+      }
+      if (img.complete && img.naturalHeight) m(); else img.addEventListener('load', m, { once: true });
+    });
   }
 
   var deviceBoxes = document.querySelectorAll('[data-devices]');
