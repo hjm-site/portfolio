@@ -66,7 +66,7 @@
   }
 
   /* ---------- 등장 효과 ---------- */
-  var revealTargets = document.querySelectorAll('.sticker, .tl, .co, .feat, .more, .skill, .sec__title');
+  var revealTargets = document.querySelectorAll('.stat, .tl, .co, .feat, .more, .skill, .sec__title');
   if (hasIO && !reduceMotion.matches) {
     var revealIO = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -140,7 +140,6 @@
   });
 
   /* ---------- 기기 화면 자동 스크롤 ---------- */
-  var paused = false;
   var PX_PER_SEC = 90; // 내려가는 속도 (화면 기준 px/초)
 
   function measure(img) {
@@ -175,7 +174,6 @@
       entries.forEach(function (en) { en.target.classList.toggle('is-playing', en.isIntersecting); });
     }, { threshold: .25 });
     Array.prototype.forEach.call(deviceBoxes, function (box) {
-      box.setAttribute('tabindex', box.getAttribute('tabindex') || '-1');
       devIO.observe(box);
     });
   } else {
@@ -189,18 +187,4 @@
     resizeTimer = setTimeout(function () { setupDevices(document); }, 200);
   });
 
-  /* 전체 멈춤/재생 버튼 (WCAG 2.2.2) */
-  var motionBtn = document.querySelector('.motion');
-  function setPaused(v) {
-    paused = v;
-    document.body.classList.toggle('is-paused', v);
-    if (!motionBtn) return;
-    motionBtn.setAttribute('aria-pressed', String(v));
-    motionBtn.querySelector('.motion__icon').textContent = v ? '▶' : '❚❚';
-    motionBtn.querySelector('.motion__label').textContent = v ? '자동 스크롤 재생하기' : '자동 스크롤 멈추기';
-  }
-  if (motionBtn) {
-    motionBtn.addEventListener('click', function () { setPaused(!paused); });
-    if (reduceMotion.matches) motionBtn.hidden = true; // 모션 줄이기 설정이면 애초에 움직이지 않아요
-  }
 })();
